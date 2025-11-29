@@ -1,0 +1,20 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 255, 255, 0.425);
+    color: white;
+}
+
+.caja1 {
+    width: 750px;
+    background-color: rgba(0, 0, 255, 0.863);
+    border-radius: 15px;
+    border: thick solid gray
+}
+
+button {
+    background-color: rgba(0, 255, 255, 0.747);;
+    color: white;
+    border-radius: 10px;
+}
